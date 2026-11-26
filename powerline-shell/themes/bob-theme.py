@@ -76,6 +76,11 @@ class DefaultColor(object):
     DALMATIAN_BG = 255  # white, for the spots
     DALMATIAN_FG = 0
 
+    GPG_CACHED_BG = 22  # dark green
+    GPG_CACHED_FG = 15
+    GPG_LOCKED_BG = 124  # dark red
+    GPG_LOCKED_FG = 15
+
     BATTERY_NORMAL_BG = 22
     BATTERY_NORMAL_FG = 7
     BATTERY_LOW_BG = 196
