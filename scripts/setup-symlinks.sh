@@ -36,3 +36,19 @@ do
     echo "$file is a symlink"
   fi
 done
+
+# Run Homebrew's ssh-agent. Copied rather than symlinked so launchd loads
+# a plain file owned by the user.
+if [ "$(uname)" = "Darwin" ]; then
+  plist=local.homebrew.ssh-agent.plist
+  mkdir -p ~/Library/LaunchAgents
+  if ! cmp -s ~/git/rjw1/dotfiles/_Library/LaunchAgents/${plist} ~/Library/LaunchAgents/${plist}
+  then
+    echo "$plist installing"
+    launchctl bootout gui/"$(id -u)" ~/Library/LaunchAgents/${plist} 2>/dev/null
+    cp ~/git/rjw1/dotfiles/_Library/LaunchAgents/${plist} ~/Library/LaunchAgents/${plist}
+    launchctl bootstrap gui/"$(id -u)" ~/Library/LaunchAgents/${plist}
+  else
+    echo "$plist is installed"
+  fi
+fi
