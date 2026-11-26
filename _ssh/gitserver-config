@@ -1,17 +1,26 @@
-Match host *github.com exec "~/bin/config-github-key.sh"
+Match host *github.com exec "~/bin/config-key.sh github"
 Host github.com
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.github
 IdentityFile ~/.ssh/id_ed25519.github
-Match host *gitlab.com exec "~/bin/config-gitlab-key.sh"
+Match host *gitlab.com exec "~/bin/config-key.sh gitlab"
 Host gitlab.com
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.gitlab
 IdentityFile ~/.ssh/id_ed25519.gitlab
-Match host 192.168.12.145 exec "~/bin/config-personal-key.sh"
+Match host codeberg.org exec "~/bin/config-key.sh codeberg"
+Host codeberg.org
+#AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.codeberg
+IdentityFile ~/.ssh/id_ed25519.codeberg
+Match host 192.168.12.145 exec "~/bin/config-key.sh personal"
 Host 192.168.12.145
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
-Match host gitea.randomness.org.uk exec "~/bin/config-personal-key.sh"
+Match host gitea.randomness.org.uk exec "~/bin/config-key.sh personal"
 Host gitea.randomness.org.uk
 Port 30009
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal

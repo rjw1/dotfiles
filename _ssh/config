@@ -1,10 +1,5 @@
 Include ~/git/rjw1/dotfiles/_ssh/ashbrook-config
 Include ~/git/rjw1/dotfiles/_ssh/ha-config
-Host *
-User bob
-IdentityFile ~/.ssh/id_ed25519.personal
-ServerAliveInterval 60
-IdentitiesOnly yes
 Include ~/git/rjw1/dotfiles/_ssh/bytemark-config
 Include ~/git/rjw1/dotfiles/_ssh/mythic-beasts-config
 Include ~/git/rjw1/dotfiles/_ssh/shell-01-config
@@ -14,3 +9,9 @@ Include ~/git/rjw1/dotfiles/_ssh/gitserver-config
 Include ~/git/rjw1/dotfiles/_ssh/hosting-randomness-config
 Include ~/git/rjw1/dotfiles/_ssh/pi-config
 Include ~/git/rjw1/dotfiles/_ssh/dxw/dxw-config
+Host *
+User bob
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
+IdentityFile ~/.ssh/id_ed25519.personal
+ServerAliveInterval 60
+IdentitiesOnly yes

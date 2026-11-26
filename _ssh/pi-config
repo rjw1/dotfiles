@@ -1,21 +1,25 @@
-Match host pi-01 exec "~/bin/config-personal-key.sh"
+Match host pi-01 exec "~/bin/config-key.sh personal"
 Host pi-01
 Hostname 192.168.12.139
 ServerAliveInterval 10
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
 RemoteForward /home/bob/.opener.sock /Users/bob/.opener.sock
 Host pi-01.purple
 Hostname 192.168.12.139
 ServerAliveInterval 10
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
-Match host debian exec "~/bin/config-personal-key.sh"
-Match localnetwork 192.168.12.124/32 exec "~/bin/config-personal-key.sh"
+Match host debian exec "~/bin/config-key.sh personal"
+Match localnetwork 192.168.12.124/32 exec "~/bin/config-key.sh personal"
 Match localnetwork 192.168.12.124/32 
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
 Host debian
 Hostname 192.168.12.123
 ServerAliveInterval 10
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal

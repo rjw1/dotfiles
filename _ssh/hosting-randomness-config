@@ -1,5 +1,6 @@
-Match host *.hosting.randomness.org.uk exec "~/bin/config-personal-key.sh"
+Match host *.hosting.randomness.org.uk exec "~/bin/config-key.sh personal"
 Host *.hosting.randomness.org.uk
 #ProxyCommand ssh -e none %r@shell-01.hosting.randomness.org.uk -W %h:%p
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal

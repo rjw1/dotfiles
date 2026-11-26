@@ -1,15 +1,18 @@
-Match host snazzy.local exec "~/bin/config-personal-key.sh"
+Match host snazzy.local exec "~/bin/config-key.sh personal"
 Host snazzy.local
 HostName 192.168.12.144
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
 
-Match host  100.106.158.64 exec "~/bin/config-personal-key.sh"
+Match host  100.106.158.64 exec "~/bin/config-key.sh personal"
 Host 100.106.158.64
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
-Match host  ts-snazzy exec "~/bin/config-personal-key.sh"
+Match host  ts-snazzy exec "~/bin/config-key.sh personal"
 Host ts-snazzy
 HostName 100.106.158.64
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal
