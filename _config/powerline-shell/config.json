@@ -4,6 +4,7 @@
     "~/git/rjw1/dotfiles/powerline-shell/segments/rbenv.py",
     "~/git/rjw1/dotfiles/powerline-shell/segments/tfenv.py",
     "~/git/rjw1/dotfiles/powerline-shell/segments/dalmatian.py",
+    "time",
     "~/git/rjw1/dotfiles/powerline-shell/segments/newline.py",
     "~/git/rjw1/dotfiles/powerline-shell/segments/git.py",
     "~/git/rjw1/dotfiles/powerline-shell/segments/newline.py",
@@ -18,6 +19,9 @@
   ],
   "mode": "flat",
   "theme": "~/git/rjw1/dotfiles/powerline-shell/themes/bob-theme.py",
+  "time": {
+    "format": "%Y-%m-%d %H:%M:%S"
+  },
   "snowman": {
     "emoji": false
   },
