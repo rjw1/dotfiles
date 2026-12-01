@@ -75,6 +75,8 @@ class DefaultColor(object):
 
     DALMATIAN_BG = 255  # white, for the spots
     DALMATIAN_FG = 0
+    DALMATIAN_BRANCH_BG = 214  # orange: dalmatian-tools isn't on main
+    DALMATIAN_BRANCH_FG = 0
 
     GPG_CACHED_BG = 22  # dark green
     GPG_CACHED_FG = 15
