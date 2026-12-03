@@ -1,3 +1,48 @@
+# Public repos only. Private and work checkouts live in ~/bin/.mrconfig.private,
+# which is pulled in once ~/bin has been cloned (run `mr co` twice on a fresh machine).
+
+[DEFAULT]
+include = cat ~/bin/.mrconfig.private 2>/dev/null || true
+
+# home
+
+[bin]
+checkout = git clone 'ssh://git@gitea.randomness.org.uk:30009/bob/local-bin-scripts.git' 'bin'
+
+# rjw1
+
+[git/rjw1/BulkKindleUSBDownloader]
+checkout = git clone 'git@github.com:bellisk/BulkKindleUSBDownloader.git' 'BulkKindleUSBDownloader'
+
+[git/rjw1/capitalbeards.org.uk]
+checkout = git clone 'git@github.com:rjw1/capitalbeards.org.uk.git' 'capitalbeards.org.uk'
+
+[git/rjw1/devopsdays.london]
+checkout = git clone 'git@github.com:devopsdays-london/devopsdays.london.git' 'devopsdays.london'
+
+[git/rjw1/dotfiles]
+checkout = git clone 'git@github.com:rjw1/dotfiles.git' 'dotfiles'
+
+[git/rjw1/gbgdata]
+checkout = git clone 'git@github.com:rjw1/gbgdata.git' 'gbgdata'
+
+[git/rjw1/MakerSkillTree]
+checkout = git clone 'https://github.com/sjpiper145/MakerSkillTree.git' 'MakerSkillTree'
+
+[git/rjw1/manyfold]
+checkout = git clone 'git@github.com:manyfold3d/manyfold.git' 'manyfold'
+
+[git/rjw1/mastodon_digest]
+checkout = git clone 'https://github.com/hodgesmr/mastodon_digest.git' 'mastodon_digest'
+
+[git/rjw1/opencode-bedrock-sso-refresh]
+checkout = git clone 'git@github.com:rjw1/opencode-bedrock-sso-refresh.git' 'opencode-bedrock-sso-refresh'
+
+[git/rjw1/OpenGuides]
+checkout = git clone 'git@github.com:OpenGuides/OpenGuides.git' 'OpenGuides'
+
+[git/rjw1/puppet-syntax]
+checkout = git clone 'git@github.com:voxpupuli/puppet-syntax.git' 'puppet-syntax'
 
 [git/rjw1/randomness-puppet]
 checkout = git clone 'git@github.com:rjw1/randomness-puppet' 'randomness-puppet'
@@ -5,93 +50,171 @@ checkout = git clone 'git@github.com:rjw1/randomness-puppet' 'randomness-puppet'
 [git/rjw1/randomness.org.uk]
 checkout = git clone 'git@github.com:rjw1/randomness.org.uk.git' 'randomness.org.uk'
 
-[git/rjw1/OpenGuides]
-checkout = git clone 'git@github.com:OpenGuides/OpenGuides.git' 'OpenGuides'
+[git/rjw1/ripasso]
+checkout = git clone 'git@github.com:cortex/ripasso.git' 'ripasso'
 
-[git/rjw1/Wiki-Toolkit]
-checkout = git clone 'git@github.com:OpenGuides/Wiki-Toolkit.git' 'Wiki-Toolkit'
-
-[git/rjw1/capitalbeards.org.uk]
-checkout = git clone 'git@github.com:rjw1/capitalbeards.org.uk.git' 'capitalbeards.org.uk'
-
-[git/rjw1/devopsdays-web]
-checkout = git clone 'git@github.com:rjw1/devopsdays-web.git' 'devopsdays-web'
-
-[git/rjw1/dotfiles]
-checkout = git clone 'git@github.com:rjw1/dotfiles.git' 'dotfiles'
-
-[git/rjw1/puppet-syntax]
-checkout = git clone 'git@github.com:voxpupuli/puppet-syntax.git' 'puppet-syntax'
-
-[.vim/bundle/vim-puppet]
-checkout = git clone 'https://github.com/rodjek/vim-puppet' 'vim-puppet'
-
-[.vim/bundle/tabular]
-checkout = git clone 'https://github.com/godlygeek/tabular' 'tabular'
-
-[.vim/bundle/vim-bracketed-paste]
-checkout = git clone 'https://github.com/ConradIrwin/vim-bracketed-paste' 'vim-bracketed-paste'
-
-[.vim/bundle/vim-terraform]
-checkout = git clone 'https://github.com/hashivim/vim-terraform.git' 'vim-terraform'
-
-[.vim/bundle/vim-airline]
-checkout = git clone 'https://github.com/vim-airline/vim-airline' 'vim-airline'
-
-[.vim/bundle/vim-fugitive]
-checkout = git clone 'https://github.com/tpope/vim-fugitive.git' 'vim-fugitive'
-
-[.vim/pack/tpope/start/surround]
-checkout = git clone 'https://tpope.io/vim/surround.git' 'surround'
-
-[.vim/pack/tpope/start/repeat]
-checkout = git clone 'https://tpope.io/vim/repeat.git' 'repeat'
-
-[.vim/pack/coc/start/coc.nvim]
-checkout = git clone --branch release 'https://github.com/neoclide/coc.nvim.git' --depth=1 'coc.nvim'
-
-[git/rjw1/ashbrook-hosting]
-checkout = git clone 'git@gitlab.com:rjw1/ashbrook-hosting.git' 'ashbrook-hosting'
-
-[.ssh]
-checkout = git clone 'keybase://private/rjw1/ssh' '.ssh'
-
-[git/rjw1/weeknotes]
-checkout = git clone 'keybase://private/rjw1/weeknotes' 'weeknotes'
+[git/rjw1/spec-store]
+checkout = git clone 'git@github.com:rjw1/spec-store.git' 'spec-store'
 
 [git/rjw1/talks]
 checkout = git clone 'git@github.com:rjw1/talks' 'talks'
 
-[.password-store]
-checkout = git clone 'keybase://private/rjw1/passwords' '.password-store'
+[git/rjw1/weekly-summary]
+checkout = git clone 'git@github.com:rjw1/weekly-summary.git' 'weekly-summary'
+
+[git/rjw1/Wiki-Toolkit]
+checkout = git clone 'git@github.com:OpenGuides/Wiki-Toolkit.git' 'Wiki-Toolkit'
 
 # dxw
-[git/dxw/opsdocs]
-checkout = git clone 'git@git.govpress.com:ops/docs.git' 'opsdocs'
 
-[git/dxw/notes]
-checkout = git clone 'keybase://private/rjw1/dxw-notes' 'notes'
+[git/dxw/beis-report-official-development-assistance]
+checkout = git clone 'git@github.com:UKGovernmentBEIS/beis-report-official-development-assistance.git' 'beis-report-official-development-assistance'
 
-[git/dxw/playbook]
-checkout = git clone 'git@github.com:dxw/playbook.git' 'playbook'
+[git/dxw/dalmatian-developer-docs]
+checkout = git clone 'git@github.com:dxw/dalmatian-developer-docs.git' 'dalmatian-developer-docs'
 
-[git/dxw/teacher-vacancy-service]
-checkout = git clone 'git@github.com:dxw/teacher-vacancy-service' 'teacher-vacancy-service'
+[git/dxw/dalmatian-sql-backup]
+checkout = git clone 'git@github.com:dxw/dalmatian-sql-backup.git' 'dalmatian-sql-backup'
 
-[git/dxw/dalmatian]
-checkout = git clone 'git@github.com:dxw/dalmatian' 'dalmatian'
+[git/dxw/dalmatian-tools]
+checkout = git clone 'git@github.com:dxw/dalmatian-tools.git' 'dalmatian-tools'
 
-[git/dxw/dns]
-checkout = git clone 'git@git.govpress.com:ops/BytemarkDNS.git' 'dns'
+[git/dxw/discovery_policy_atlas]
+checkout = git clone 'git@github.com:nestauk/discovery_policy_atlas.git' 'discovery_policy_atlas'
 
-[git/dxw/scripts]
-checkout = git clone 'git@git.govpress.com:ops/scripts.git' 'scripts'
+[git/dxw/ds-caselaw-data-enrichment-service]
+checkout = git clone 'git@github.com:nationalarchives/ds-caselaw-data-enrichment-service.git' 'ds-caselaw-data-enrichment-service'
+
+[git/dxw/ds-caselaw-editor-ui]
+checkout = git clone 'https://github.com/nationalarchives/ds-caselaw-editor-ui.git' 'ds-caselaw-editor-ui'
+
+[git/dxw/ds-caselaw-marklogic]
+checkout = git clone 'git@github.com:nationalarchives/ds-caselaw-marklogic.git' 'ds-caselaw-marklogic'
+
+[git/dxw/ds-caselaw-pdf-conversion]
+checkout = git clone 'git@github.com:nationalarchives/ds-caselaw-pdf-conversion.git' 'ds-caselaw-pdf-conversion'
+
+[git/dxw/ds-caselaw-public-ui]
+checkout = git clone 'git@github.com:nationalarchives/ds-caselaw-public-ui.git' 'ds-caselaw-public-ui'
+
+[git/dxw/ds-find-caselaw-docs]
+checkout = git clone 'git@github.com:nationalarchives/ds-find-caselaw-docs.git' 'ds-find-caselaw-docs'
+
+[git/dxw/dxw-papertrail]
+checkout = git clone 'git@github.com:dxw/dxw-papertrail.git' 'dxw-papertrail'
 
 [git/dxw/foxhound]
 checkout = git clone 'git@github.com:dxw/foxhound.git' 'foxhound'
 
-[git/dxw/seal]
-checkout = git clone 'git@github.com:dxw/seal.git' 'seal'
+[git/dxw/kingfisher]
+checkout = git clone 'https://github.com/mongodb/kingfisher' 'kingfisher'
+
+[git/dxw/mail-notify]
+checkout = git clone 'git@github.com:dxw/mail-notify.git' 'mail-notify'
+
+[git/dxw/nesta-your-priorities]
+checkout = git clone 'git@github.com:dxw/nesta-your-priorities.git' 'nesta-your-priorities'
+
+[git/dxw/opsgenie-alert-tagging]
+checkout = git clone 'git@github.com:dxw/opsgenie-alert-tagging.git' 'opsgenie-alert-tagging'
+
+[git/dxw/opsgenie-schedule]
+checkout = git clone 'git@github.com:dxw/opsgenie-schedule.git' 'opsgenie-schedule'
+
+[git/dxw/opsgenie-tools]
+checkout = git clone 'git@github.com:dxw/opsgenie-tools.git' 'opsgenie-tools'
+
+[git/dxw/playbook]
+checkout = git clone 'git@github.com:dxw/playbook.git' 'playbook'
+
+[git/dxw/security-alert-notifier]
+checkout = git clone 'git@github.com:dxw/security-alert-notifier.git' 'security-alert-notifier'
+
+[git/dxw/signon]
+checkout = git clone 'git@github.com:alphagov/signon.git' 'signon'
+
+[git/dxw/support-rota]
+checkout = git clone 'git@github.com:dxw/support-rota.git' 'support-rota'
+
+[git/dxw/teacher-vacancy-service]
+checkout = git clone 'git@github.com:dxw/teacher-vacancy-service' 'teacher-vacancy-service'
+
+[git/dxw/terraform-aws-tfvars-s3]
+checkout = git clone 'git@github.com:dxw/terraform-aws-tfvars-s3.git' 'terraform-aws-tfvars-s3'
+
+[git/dxw/terraform-code-playbook]
+checkout = git clone 'git@github.com:dxw/terraform-code-playbook.git' 'terraform-code-playbook'
+
+[git/dxw/terraform-dxw-dalmatian-account-bootstrap]
+checkout = git clone 'git@github.com:dxw/terraform-dxw-dalmatian-account-bootstrap.git' 'terraform-dxw-dalmatian-account-bootstrap'
+
+[git/dxw/terraform-dxw-dalmatian-infrastructure]
+checkout = git clone 'git@github.com:dxw/terraform-dxw-dalmatian-infrastructure.git' 'terraform-dxw-dalmatian-infrastructure'
+
+[git/dxw/terraform-template]
+checkout = git clone 'git@github.com:dxw/terraform-template.git' 'terraform-template'
+
+[git/dxw/vpc-flow-log-analysis]
+checkout = git clone 'git@github.com:FlorianPfisterer/vpc-flow-log-analysis.git' 'vpc-flow-log-analysis'
 
 [git/dxw/whippet]
-checkout = git clone --recurse-submodules https://github.com/dxw/whippet.git whippet
+checkout = git clone --recurse-submodules 'https://github.com/dxw/whippet.git' 'whippet'
+
+# other
+
+[git/other/2fas-backup-decryptor]
+checkout = git clone 'git@github.com:elliotwutingfeng/2fas-backup-decryptor.git' '2fas-backup-decryptor'
+
+[git/other/apple-silicon-accelerometer]
+checkout = git clone 'https://github.com/olvvier/apple-silicon-accelerometer' 'apple-silicon-accelerometer'
+
+[git/other/cc-completion]
+checkout = git clone 'https://github.com/hmmf022/cc-completion.git' 'cc-completion'
+
+# vim
+
+[.vim/bundle/gitlink-vim]
+checkout = git clone 'git@github.com:mazubieta/gitlink-vim.git' 'gitlink-vim'
+
+[.vim/bundle/rust.vim]
+checkout = git clone 'https://github.com/rust-lang/rust.vim.git' 'rust.vim'
+
+[.vim/bundle/tabular]
+checkout = git clone 'https://github.com/godlygeek/tabular' 'tabular'
+
+[.vim/bundle/terminus]
+checkout = git clone 'https://github.com/wincent/terminus.git' 'terminus'
+
+[.vim/bundle/vim-airline]
+checkout = git clone 'https://github.com/vim-airline/vim-airline' 'vim-airline'
+
+[.vim/bundle/vim-bracketed-paste]
+checkout = git clone 'https://github.com/ConradIrwin/vim-bracketed-paste' 'vim-bracketed-paste'
+
+[.vim/bundle/vim-clipper]
+checkout = git clone 'https://github.com/wincent/vim-clipper.git' 'vim-clipper'
+
+[.vim/bundle/vim-fugitive]
+checkout = git clone 'https://github.com/tpope/vim-fugitive.git' 'vim-fugitive'
+
+[.vim/bundle/vim-gemini]
+checkout = git clone 'https://github.com/KaraMCC/vim-gemini.git' 'vim-gemini'
+
+[.vim/bundle/vim-puppet]
+checkout = git clone 'https://github.com/rodjek/vim-puppet' 'vim-puppet'
+
+[.vim/bundle/vim-terraform]
+checkout = git clone 'https://github.com/hashivim/vim-terraform.git' 'vim-terraform'
+
+[.vim/pack/coc/start/coc.nvim]
+checkout = git clone --branch release --depth=1 'https://github.com/neoclide/coc.nvim.git' 'coc.nvim'
+
+[.vim/pack/github/start/copilot.vim]
+checkout = git clone 'https://github.com/github/copilot.vim.git' 'copilot.vim'
+
+[.vim/pack/tpope/start/repeat]
+checkout = git clone 'https://tpope.io/vim/repeat.git' 'repeat'
+
+[.vim/pack/tpope/start/surround]
+checkout = git clone 'https://tpope.io/vim/surround.git' 'surround'
+
