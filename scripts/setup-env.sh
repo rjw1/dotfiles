@@ -2,7 +2,8 @@
 #script to set up things for my working environment
 
 # setup homebrew
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # install git
 
@@ -29,8 +30,7 @@ echo "export HOMEBREW_GITHUB_API_TOKEN=${homebrewtoken}" >> ~/.bashrc.local.d/ZZ
 
 
 # run brew bundle
-brew tap homebrew/bundle
-brew bundle
+brew bundle --file=~/Brewfile
 
 # install python things
 
@@ -54,18 +54,21 @@ read -s -r
 
 
 mr co
+# second pass picks up ~/bin/.mrconfig.private, which the first pass cloned
+mr co
 
 #setup dotfiles properly
 
-~/git/rjw1/dotfiles/setup-symlinks.sh
+~/git/rjw1/dotfiles/scripts/setup-symlinks.sh
 
 # install rbenv rubies
 
-~/git/rjw1/dotfiles/install-rubies.sh
+~/git/rjw1/dotfiles/scripts/install-rubies.sh
 
 # remove bootstrap dotfiles
 
 rm -rf ~/git/dotfiles-bs
 # make sure im using homebrew bash
-sudo bash -c 'echo /usr/local/bin/bash >> /etc/shells'
-chsh -s /usr/local/bin/bash
+BREW_BASH="$(brew --prefix)/bin/bash"
+grep -qx "$BREW_BASH" /etc/shells || echo "$BREW_BASH" | sudo tee -a /etc/shells >/dev/null
+chsh -s "$BREW_BASH"
