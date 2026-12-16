@@ -1,5 +1,6 @@
 Match host sparkly.local exec "~/bin/config-key.sh personal"
 Host sparkly.local
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_ecdsa.personal
 IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal

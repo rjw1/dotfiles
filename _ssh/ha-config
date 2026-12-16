@@ -3,5 +3,6 @@ Host ha
 HostName 192.168.12.169
 User root
 #AddKeysToAgent 36000
+IdentityFile ~/.ssh/id_ecdsa.personal
 IdentityFile ~/.ssh/id_mldsa44-ed25519.personal
 IdentityFile ~/.ssh/id_ed25519.personal

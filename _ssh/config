@@ -11,6 +11,7 @@ Include ~/git/rjw1/dotfiles/_ssh/pi-config
 Include ~/git/rjw1/dotfiles/_ssh/dxw/dxw-config
 Host *
 User bob
+IdentityFile ~/.ssh/id_ecdsa.personal
 IdentityFile ~/.ssh/id_ed25519.personal
 ServerAliveInterval 60
 IdentitiesOnly yes
