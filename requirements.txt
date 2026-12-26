@@ -15,7 +15,7 @@ internetarchive==5.5.1
 jsonpatch==1.49
 jsonpointer==2.4
 packaging==19.2
-pathspec==0.5.9
+pathspec==0.12.1
 pip-review==1.0
 powerline-shell==0.7.0
 pyparsing==2.4.7
