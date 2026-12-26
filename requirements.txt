@@ -12,7 +12,7 @@ GitPython==3.2.1
 gpg==1.13.1
 idna==3.15
 internetarchive==5.5.1
-jsonpatch==1.24
+jsonpatch==1.49
 jsonpointer==2.4
 packaging==19.2
 pathspec==0.5.9
