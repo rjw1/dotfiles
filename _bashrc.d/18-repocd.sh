@@ -24,4 +24,4 @@ _repo_complete() {
   fi
 }
 
-complete -F _repo_complete repo
+complete -F _repo_complete repo repo-layout
