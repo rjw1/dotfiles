@@ -20,7 +20,7 @@ pip-review==1.0
 powerline-shell==0.7.0
 pyparsing==2.4.7
 PyYAML==5.4.1
-requests==2.33.0
+requests==2.34.2
 schema==0.7.8
 six==1.12.0
 smmap2==2.0.5
